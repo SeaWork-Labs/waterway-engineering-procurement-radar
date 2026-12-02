@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "航道工程招投标采购机会雷达"
+display_name_en: "Waterway Engineering Procurement Opportunity Radar"
+short_description: "发现航道建设、整治疏浚、维护养护与专业服务机会"
+description: "查询内河与沿海航道新建扩建、整治疏浚、维护养护、护岸导流及勘察设计监理检测公告；默认全国近30天第1页，分析最多5页样本。"
+default_prompt: "使用 $waterway-engineering-procurement-radar 查找航道工程招投标采购机会，按公告原文核验通航目标、工程范围、航道尺度和金额口径。"
+examples_zh:
+  - "查全国近30天航道工程招投标采购公告，先看第1页。"
+  - "查江苏航道新建扩建、整治疏浚、维护养护和护岸导流项目，区分施工与专业服务。"
+  - "分析近6个月航道工程公告的地区、工程类型、航道等级和采购阶段分布，说明样本范围。"
+examples_en:
+  - "Find nationwide waterway engineering tender notices from the past 30 days, starting with page one."
+  - "Find waterway construction, expansion, regulation, dredging, maintenance, and bank-protection projects in Jiangsu, separating construction from professional services."
+  - "Analyze the regional, project-type, waterway-class, and procurement-stage distribution of waterway engineering notices over six months, stating the sample scope."
+interface:
+  display_name: "航道工程招投标采购机会雷达"
+  short_description: "发现航道建设、整治疏浚、维护养护与专业服务机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $waterway-engineering-procurement-radar 查找航道工程招投标采购机会。"
